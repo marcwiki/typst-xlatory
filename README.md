@@ -1,5 +1,8 @@
 # typst-xlatory
 
+> **Note:** This Haskell prototype is no longer actively maintained.
+> Please check out its Python successor **[Book-Flow](https://github.com)**, which expands the single-source Typst & CAT workflow into a full multi-format publishing engine (Print PDF, EPUB 3, Web HTML, Obsidian Knowledge Vaults, and Social DRM).
+
 [![Typst Forum](https://img.shields.io/badge/Typst_Forum-Showcase-239DAD)](https://forum.typst.app/t/typst-xlatory-lossless-round-trip-translation-workflow-for-typst-cat-tools-omegat-weblate-crowdin/10313)
 
 **A lossless round-trip transpiler connecting [Typst](https://typst.app) documents with CAT tools (like [OmegaT](https://omegat.org), Weblate, or Crowdin) via standard Java `.properties` files.**
